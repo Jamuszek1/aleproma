@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALEproma — najlepsze okazje i rabaty</title>
+<meta name="description" content="ALEproma — codzienne okazje, rabaty i promocje z polskich sklepów. Sprawdź najnowsze oferty w jednym miejscu.">
+<meta name="theme-color" content="#0b122b">
+<style>
+  :root{
+    --bg1:#0b122b; --bg2:#111620; --card:#141b30; --card2:#1a2340;
+    --line:#26304d; --txt:#f3f6fb; --sub:#a6b0c4; --acc:#00e096; --acc2:#00966a;
+    --warn:#e83e4a; --r:18px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Montserrat,Arial,sans-serif;
+    background:linear-gradient(180deg,var(--bg1) 0%,var(--bg2) 60%,#0d1119 100%);
+    color:var(--txt); min-height:100vh; line-height:1.45;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:18px 14px 40px}
+
+  /* Nagłówek */
+  header{display:flex;align-items:center;gap:12px;padding:10px 4px 16px}
+  .logo{
+    width:46px;height:46px;border-radius:13px;flex:0 0 46px;
+    background:linear-gradient(135deg,var(--acc),#00b37a);
+    display:flex;align-items:center;justify-content:center;
+    font-weight:900;font-size:22px;color:#08101a;letter-spacing:-1px;
+    box-shadow:0 6px 20px rgba(0,224,150,.25);
+  }
+  header h1{font-size:22px;margin:0;letter-spacing:-.3px}
+  header h1 span{color:var(--acc)}
+  header p{margin:1px 0 0;font-size:12.5px;color:var(--sub)}
+
+  /* Wyszukiwarka */
+  .search{position:relative;margin:4px 0 10px}
+  .search input{
+    width:100%;padding:14px 44px 14px 16px;border-radius:14px;
+    border:1px solid var(--line);background:var(--card);color:var(--txt);
+    font-size:15px;outline:none;
+  }
+  .search input:focus{border-color:var(--acc);box-shadow:0 0 0 3px rgba(0,224,150,.14)}
+  .search .ico{position:absolute;right:14px;top:50%;transform:translateY(-50%);opacity:.55;font-size:16px}
+
+  /* Filtry kategorii */
+  .chips{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{
+    flex:0 0 auto;padding:8px 14px;border-radius:999px;border:1px solid var(--line);
+    background:var(--card);color:var(--sub);font-size:13px;cursor:pointer;
+    white-space:nowrap;transition:.15s;user-select:none;
+  }
+  .chip.on{background:var(--acc);border-color:var(--acc);color:#08131d;font-weight:700}
+
+  /* Kafelki */
+  .grid{display:grid;grid-template-columns:1fr;gap:12px}
+  @media(min-width:620px){.grid{grid-template-columns:1fr 1fr}}
+  .card{
+    position:relative;background:linear-gradient(160deg,var(--card2),var(--card));
+    border:1px solid var(--line);border-radius:var(--r);padding:16px 16px 14px;
+    display:flex;flex-direction:column;gap:8px;overflow:hidden;
+  }
+  .card::before{
+    content:"";position:absolute;left:0;top:14px;bottom:14px;width:4px;border-radius:4px;
+    background:var(--acc);opacity:.85;
+  }
+  .meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .badge{
+    font-size:11px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;
+    padding:4px 10px;border-radius:999px;background:#1c2745;color:var(--acc);
+  }
+  .disc{font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;background:var(--warn);color:#fff}
+  .rate{margin-left:auto;font-size:11.5px;color:var(--sub);font-weight:700}
+  .card h2{font-size:17.5px;margin:0;letter-spacing:-.2px;line-height:1.25}
+  .card .sub{font-size:13px;color:var(--sub);margin:0}
+  .price{font-size:19px;font-weight:800;color:var(--acc)}
+  .btn{
+    margin-top:4px;display:inline-block;text-align:center;text-decoration:none;
+    padding:11px 14px;border-radius:12px;font-weight:700;font-size:14px;
+    background:var(--acc);color:#07121c;transition:.15s;
+  }
+  .btn:hover{filter:brightness(1.08)}
+  .empty{text-align:center;color:var(--sub);padding:36px 10px;font-size:14.5px}
+  .empty b{color:var(--txt)}
+
+  /* Stopka */
+  footer{margin-top:26px;padding:18px 6px 0;border-top:1px solid var(--line);
+    font-size:12px;color:var(--sub);text-align:center;line-height:1.7}
+  footer a{color:var(--acc);text-decoration:none}
+  .disc-note{background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:10px 14px;margin-bottom:12px;font-size:11.5px;color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="logo">A</div>
+    <div>
+      <h1>AL<span>Eproma</span></h1>
+      <p>Najlepsze okazje i rabaty w jednym miejscu · @aleproma</p>
+    </div>
+  </header>
+
+  <div class="search">
+    <input id="q" type="search" inputmode="search" placeholder="Szukaj okazji, sklepu, kategorii…" autocomplete="off">
+    <span class="ico">🔍</span>
+  </div>
+
+  <div class="chips" id="chips"></div>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" hidden></div>
+
+  <footer>
+    <div class="disc-note">
+      ℹ️ Niektóre linki na tej stronie to <b>linki afiliacyjne</b> — jeśli kupisz przez nie,
+      ALEproma może otrzymać prowizję. Cena dla Ciebie pozostaje bez zmian. Dziękujemy!
+    </div>
+    <div>© <span id="rok"></span> ALEproma · <a href="https://x.com/aleproma" target="_blank" rel="noopener">X</a> ·
+      <a href="https://www.instagram.com/aleproma" target="_blank" rel="noopener">Instagram</a> ·
+      <a href="https://www.facebook.com/aleproma" target="_blank" rel="noopener">Facebook</a></div>
+    <div style="opacity:.65;margin-top:4px">Strona aktualizowana automatycznie · dane z linki.json</div>
+  </footer>
+</div>
+
+<script>
+"use strict";
+/* ALEproma — link-in-bio: jeden lekki plik, zero zewnętrznych zależności.
+   Pobiera linki.json z cache:"no-store" (zawsze świeże dane po deployu). */
+
+const GRID = document.getElementById("grid");
+const CHIPS = document.getElementById("chips");
+const EMPTY = document.getElementById("empty");
+const Q = document.getElementById("q");
+
+let WSZYSTKIE = [];
+let AKTYWNA = "Wszystkie";
+let FRAZA = "";
+
+/* Dane awaryjne — gdy strona otwarta lokalnie z file:// (fetch zablokowany) */
+const FALLBACK = [
+  {id:0, title:"Tu pojawią się okazje", subtitle:"Pierwsza publikacja zaktualizuje linki.json",
+   category:"Inne", price:"", discount:"", url:"#", description:"", rating:0, added:""}
+];
+
+function esc(s){
+  return String(s == null ? "" : s)
+    .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
+    .replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+}
+
+function normalizuj(s){
+  return String(s || "").toLowerCase()
+    .normalize("NFD").replace(/[\u0300-\u036f]/g,"")
+    .replace(/ł/g,"l");
+}
+
+/* Bezpieczny URL — tylko http(s), inaczej "#" */
+function safeUrl(u){
+  return /^https?:\/\//i.test(String(u || "")) ? u : "#";
+}
+
+function kategorie(){
+  const set = new Set(["Wszystkie"]);
+  WSZYSTKIE.forEach(o => { if (o.category) set.add(o.category); });
+  return Array.from(set);
+}
+
+function rysujChipsy(){
+  CHIPS.innerHTML = "";
+  kategorie().forEach(k => {
+    const c = document.createElement("div");
+    c.className = "chip" + (k === AKTYWNA ? " on" : "");
+    c.textContent = k;
+    c.onclick = () => { AKTYWNA = k; rysujChipsy(); rysuj(); };
+    CHIPS.appendChild(c);
+  });
+}
+
+function filtruj(){
+  const f = normalizuj(FRAZA);
+  return WSZYSTKIE.filter(o => {
+    if (AKTYWNA !== "Wszystkie" && (o.category || "Inne") !== AKTYWNA) return false;
+    if (!f) return true;
+    return normalizuj([o.title, o.subtitle, o.category, o.description, o.price, o.discount].join(" "))
+      .includes(f);
+  });
+}
+
+function rysuj(){
+  const lista = filtruj();
+  GRID.innerHTML = "";
+  if (!lista.length){
+    EMPTY.hidden = false;
+    EMPTY.innerHTML = FRAZA
+      ? "Brak wyników dla <b>\"" + esc(FRAZA) + "\"</b>. Spróbuj innej frazy."
+      : "Brak okazji w tej kategorii. Zajrzyj wkrótce!";
+    return;
+  }
+  EMPTY.hidden = true;
+  const frag = document.createDocumentFragment();
+  lista.forEach(o => {
+    const card = document.createElement("article");
+    card.className = "card";
+    const rating = Number(o.rating) > 0
+      ? '<span class="rate">★ ' + Number(o.rating).toFixed(1) + "/10</span>" : "";
+    card.innerHTML =
+      '<div class="meta">' +
+        (o.category ? '<span class="badge">' + esc(o.category) + "</span>" : "") +
+        (o.discount ? '<span class="disc">' + esc(o.discount) + "</span>" : "") +
+        rating +
+      "</div>" +
+      '<h2>' + esc(o.title || "Okazja") + "</h2>" +
+      (o.subtitle ? '<p class="sub">' + esc(o.subtitle) + "</p>" : "") +
+      (o.price ? '<div class="price">' + esc(o.price) + "</div>" : "") +
+      '<a class="btn" href="' + esc(safeUrl(o.url)) + '" target="_blank" rel="noopener nofollow sponsored">Zobacz okazję →</a>';
+    frag.appendChild(card);
+  });
+  GRID.appendChild(frag);
+}
+
+async function start(){
+  try {
+    const resp = await fetch("linki.json", { cache: "no-store" });
+    if (!resp.ok) throw new Error("HTTP " + resp.status);
+    const dane = await resp.json();
+    WSZYSTKIE = Array.isArray(dane) ? dane : [];
+    if (!WSZYSTKIE.length) WSZYSTKIE = FALLBACK;
+  } catch (e) {
+    WSZYSTKIE = FALLBACK;
+  }
+  rysujChipsy();
+  rysuj();
+}
+
+Q.addEventListener("input", () => { FRAZA = Q.value.trim(); rysuj(); });
+document.getElementById("rok").textContent = new Date().getFullYear();
+start();
+</script>
+</body>
+</html>

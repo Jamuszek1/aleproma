@@ -1,5 +1,16 @@
 [
  {
+  "id": 95,
+  "tytul": "Laptop gamingowy z ekranem 2.5K i słuchawkami",
+  "kategoria": "Elektronika",
+  "cena": 4099,
+  "sklep": "RTV Euro AGD",
+  "link": "https://www.euro.com.pl/cms/hyperx-monitor-lub-sluchawki-za-1zl.bhtml",
+  "dodano": "2026-12-24T13:17",
+  "koniec": "2026-12-31",
+  "afiliacja": false
+ },
+ {
   "id": 96,
   "tytul": "Lattafa Khamrah Waha 100 ml",
   "kategoria": "Uroda",

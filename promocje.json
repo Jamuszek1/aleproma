@@ -1,5 +1,16 @@
 [
  {
+  "id": 106,
+  "tytul": "Pobyt na Malcie z przelotem i hotelem",
+  "kategoria": "Podróże",
+  "cena": 649,
+  "sklep": "www2.esky.pl",
+  "link": "https://www2.esky.pl/lot+hotel/portfolio/details/select-room?rooms%5B0%5D%5Badults%5D=2&datesTab=flexDates&stayLength=3%3A4&arrivalPlaces=co-MT&mustIncludeWeekend=true&context=pl-packages&sort%5BTotalPrice%5D=asc&partner_id=FLY4FREEPACKAGES&fmg_filter=5sr%2C4sr%2C5gr%2C4_5gr%2C4gr&portfolioToken=fdbce624-d013-4271-9b8e-3c1be988b36f&packageId=MjcwMTA5OjQ6cGw6Mzc1MDA0OA&flightOptionId=V01JTUxBMjcwMTA5MjIzLjE3M3x8VzYxNDA5OjA6MCNNTEFXTUkyNzAxMTM3OHx8RlI4OTAxOjE6MA&departureCode=WMI&arrivalCode=MLA&checkInDate=2027-01-09&checkOutDate=2027-01-13&destinationDepartureDate=2027-01-09&returnArrivalDate=2027-01-13&metaCode=3750048&pricePresentation=perpax&destinationArrivalDate=2027-01-09&returnDepartureDate=2027-01-12&refreshToken=1798063736875&ctags=f4fid%3Amateusz",
+  "dodano": "2026-12-24T14:40",
+  "koniec": "2026-12-31",
+  "afiliacja": false
+ },
+ {
   "id": 102,
   "tytul": "Suszarka BOSCH WQG244CSPL 9kg z pompą ciepła",
   "kategoria": "AGD",
